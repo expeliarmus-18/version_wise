@@ -4,8 +4,8 @@ spring:
 
   datasource:
     url: ${DB_URL:jdbc:postgresql://localhost:5432/versionwise}
-    username: ${DB_USERNAME:postgres}
-    password: ${DB_PASSWORD:samay1821}
+    username: ${DB_USERNAME}
+    password: ${DB_PASSWORD}
     driver-class-name: org.postgresql.Driver
 
   jpa:
@@ -15,9 +15,9 @@ spring:
 
 app:
   security:
-    jwt-secret: ${JWT_SECRET:8989564800942517304098272699901821}
+    jwt-secret: ${JWT_SECRET}
 
   ai-service:
-    base-url: ${AI_SERVICE_URL:http://localhost:8000}
+    base-url: ${AI_SERVICE_URL}
     connect-timeout: 5s
     read-timeout: 120s
